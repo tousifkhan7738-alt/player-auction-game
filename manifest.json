@@ -1,0 +1,18 @@
+{
+  "name": "Player Auction Game",
+  "short_name": "PlayerAuction",
+  "description": "Build your dream cricket squad in solo or online custom room auctions.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#183A2A",
+  "theme_color": "#183A2A",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
