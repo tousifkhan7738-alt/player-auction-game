@@ -5,33 +5,56 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Player Auction Game</title>
   <style>
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f6f6f3; color: #151515; line-height: 1.65; }
+    :root { --bg: #f6f6f3; --card: #ffffff; --text: #151515; --muted: #555; --accent: #183a2a; --border: #e2e2dd; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
     .wrap { max-width: 780px; margin: 0 auto; padding: 28px 16px 60px; }
-    .card { background: #fff; border: 1px solid #e2e2dd; border-radius: 18px; padding: 28px 24px; }
-    h1, h2 { color: #183a2a; }
-    h1 { margin: 0 0 6px; font-size: 1.7rem; }
-    .updated { margin: 0 0 20px; font-size: 0.9rem; color: #555; }
-    .disclaimer { margin-top: 22px; padding: 14px; border-radius: 12px; background: #eef3f0; border-left: 4px solid #183a2a; font-size: 0.9rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px 24px; box-shadow: 0 4px 18px rgba(0,0,0,0.04); }
+    h1 { margin: 0 0 6px; font-size: 1.75rem; color: var(--accent); }
+    .updated { margin: 0 0 22px; font-size: 0.9rem; color: var(--muted); }
+    h2 { margin: 24px 0 8px; font-size: 1.15rem; color: var(--accent); }
+    p, li { font-size: 0.96rem; color: #262626; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    .disclaimer { margin-top: 24px; padding: 14px 16px; border-radius: 12px; background: #eef3f0; border-left: 4px solid var(--accent); font-size: 0.9rem; }
   </style>
 </head>
 <body>
-  <div class="wrap"><div class="card">
-    <h1>Privacy Policy</h1>
-    <p class="updated"><strong>Player Auction Game</strong> &bull; Last updated: December 28, 2026</p>
-    <p>This Privacy Policy explains how <strong>Player Auction Game</strong> handles information when you play the game in a web browser or Android app.</p>
-    <h2>1. Local Storage</h2>
-    <p>The game uses your device's <code>localStorage</code> only to save solo progress, team selection, and in-game power-up inventory. This data stays on your device.</p>
-    <h2>2. Online Multiplayer Rooms (Firebase)</h2>
-    <p>When you create or join a Custom Room, temporary room state (room code, city team names, bids, and squads) syncs via <strong>Google Firebase Realtime Database</strong>. No account, password, phone number, or email is required to play.</p>
-    <h2>3. Advertising</h2>
-    <p>If optional ads (such as Google AdMob or AdSense) are enabled, those third-party services may collect standard device identifiers or ad interaction data under their own privacy policies: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> and <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
-    <h2>4. Audio &amp; Media</h2>
-    <p>Portraits, sound effects, background music, and announcer voice clips are bundled locally for offline playback. The game does not access your microphone, camera, contacts, or photos.</p>
-    <h2>5. Children's Privacy</h2>
-    <p>This game does not knowingly collect personal information from children under 13.</p>
-    <h2>6. Contact</h2>
-    <p>For questions, contact: <strong>tousifkhan7738@gmail.com</strong></p>
-    <div class="disclaimer"><strong>Unofficial Fan Game Disclaimer:</strong> Player Auction Game is an independent simulation game for entertainment and is not affiliated with any cricket board, league, or franchise.</div>
-  </div></div>
+  <div class="wrap">
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="updated"><strong>Player Auction Game</strong> &bull; Last updated: December 28, 2026</p>
+
+      <p>This Privacy Policy explains how <strong>Player Auction Game</strong> handles information when you play the game in a web browser or Android app.</p>
+
+      <h2>1. Information We Store Locally</h2>
+      <p>The game uses your device's browser/app local storage (<code>localStorage</code>) only to save your solo game progress, team selections, and in-game power-up inventory. This data stays on your device and is not sent to our servers.</p>
+
+      <h2>2. Online Multiplayer Rooms (Firebase)</h2>
+      <p>When you voluntarily create or join a Custom Room, temporary room state (room code, selected city team names, bids, and squad lists) is synced through <strong>Google Firebase Realtime Database</strong> so players in the same room can play together in real time. We do not require account sign-up, passwords, phone numbers, or email addresses to play.</p>
+
+      <h2>3. Advertising (Third-Party Services)</h2>
+      <p>If optional rewarded or banner advertisements are enabled in the web or mobile app version (such as Google AdMob or Google AdSense), those third-party providers may collect standard device identifiers, IP address, or ad interaction data according to their own privacy policies.</p>
+      <ul>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>Firebase Privacy &amp; Security: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>4. Audio &amp; Media Assets</h2>
+      <p>Player portraits, sound effects, background music, and announcer voice clips are bundled locally inside the game for offline-friendly playback. The app does not access your microphone, camera, contacts, or personal photos.</p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>This game does not knowingly collect personally identifiable information from children under 13. If you believe any personal information was submitted through a third-party service, please contact us to have it reviewed.</p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time as features or advertising integrations are added. Any updates will be posted on this page with a revised date.</p>
+
+      <h2>7. Contact</h2>
+      <p>For questions about this Privacy Policy, you can contact the developer at: <strong>tousifkhan7738@gmail.com</strong> *(replace with your preferred support email before Play Store submission)*.</p>
+
+      <div class="disclaimer">
+        <strong>Unofficial Fan Game Disclaimer:</strong> Player Auction Game is an independent simulation game created for entertainment. It is not affiliated with, endorsed by, or officially connected to any cricket board, league, franchise, or governing body.
+      </div>
+    </div>
+  </div>
 </body>
 </html>
